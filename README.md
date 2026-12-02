@@ -1,27 +1,32 @@
 Hi, I'm N M Abu Sayed Sarker 👋
 
-Student | Hobby Web Developer | Bangladesh 🇧🇩
+Student · Hobby Web Developer · Bangladesh 🇧🇩
 
-I'm N M Abu Sayed Sarker, also known as Sayed Sarker. I'm a student from Bangladesh who enjoys building practical web-based tools and digital solutions.
+I'm a student from Bangladesh who enjoys exploring technology and building practical web-based tools.
 
-I like exploring technology, creating useful applications, and learning through real-world projects.
+- 🌱 Interested in web development and learning by building real projects.
+- 🛠️ I enjoy creating useful digital tools with HTML, CSS and JavaScript.
+- 🎨 Interested in clean UI/UX and educational technology.
+- 📍 Based in Bangladesh.
 
-🌐 Portfolio: https://sarkersayed.pages.dev/
+🌐 "Visit My Portfolio" (https://sarkersayed.pages.dev/)
+
+---
 
 🚀 Featured Projects
 
-Project| Description| Live Demo
-Photo Resizer| Resize, crop and compress photos and signatures.| "Visit" (https://photo-re-size.netlify.app/)
-Area Weather| Check weather information for towns and villages.| "Visit" (https://weather-areas.netlify.app/)
-Expense Tracker| Track income, expenses and monthly budgets.| "Visit" (https://expances-tracker.netlify.app/)
-BD GPA Calculator| Calculate SSC, HSC and university GPA/CGPA.| "Visit" (https://gpa-grading.netlify.app/)
-Taka Converter| Convert BDT into other currencies.| "Visit" (https://taka-converter.netlify.app/)
-Easy OMR Scanner| A Bangla-interface OMR checking tool for teachers.| "Visit" (https://easyomr.pages.dev/)
+Project| Description| Status
+"Photo Resizer" (https://photo-re-size.netlify.app/)| Resize, crop and compress photos and signatures.| Live
+"Area Weather" (https://weather-areas.netlify.app/)| Check weather information for towns and villages.| Live
+"Expense Tracker" (https://expances-tracker.netlify.app/)| Track income, expenses and monthly budgets.| Live
+"BD GPA Calculator" (https://gpa-grading.netlify.app/)| Calculate SSC, HSC and university GPA/CGPA.| Live
+"Taka Converter" (https://taka-converter.netlify.app/)| Convert BDT into other currencies.| Live
+"Easy OMR Scanner" (https://easyomr.pages.dev/)| A Bangla-interface OMR checking tool for teachers.| 🧪 Testing
 
-💡 Interests
+🧰 Interests
 
 - Web development
-- HTML, CSS and JavaScript
+- HTML · CSS · JavaScript
 - Building useful digital tools
 - UI/UX design
 - Educational technology
@@ -29,14 +34,14 @@ Easy OMR Scanner| A Bangla-interface OMR checking tool for teachers.| "Visit" (h
 
 🌍 Find Me Online
 
-- 🌐 Portfolio: https://sarkersayed.pages.dev/
-- 📸 Instagram: https://www.instagram.com/its.sayeds/
-- ✈️ Telegram: https://t.me/nmabusayed06
+- 🌐 "Portfolio" (https://sarkersayed.pages.dev/)
+- 📸 "Instagram" (https://www.instagram.com/its.sayeds/)
+- ✈️ "Telegram" (https://t.me/nmabusayed06)
 
 📬 Contact
 
-For project-related questions and collaboration enquiries, please visit my portfolio.
+For project-related questions or collaboration enquiries, please reach out through my "portfolio" (https://sarkersayed.pages.dev/).
 
 ---
 
-⭐ Thanks for visiting my GitHub profile!
+<p align="center">⭐ Thanks for visiting my GitHub profile!</p>
