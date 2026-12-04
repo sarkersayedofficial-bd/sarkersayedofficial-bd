@@ -31,7 +31,7 @@ I enjoy exploring technology and building practical web-based tools.
 | [Expense Tracker](https://expances-tracker.netlify.app/) | Track income, expenses and monthly budgets. | 🟢 Live |
 | [BD GPA Calculator](https://gpa-grading.netlify.app/) | Calculate SSC, HSC and university GPA/CGPA. | 🟢 Live |
 | [Taka Converter](https://taka-converter.netlify.app/) | Convert BDT into other currencies. | 🟢 Live |
-| [Easy OMR Scanner](https://easyomr.pages.dev/) | A Bangla-interface OMR checking tool for teachers. | 🧪 Testing |
+| [Easy OMR Scanner](https://easyomr.pages.dev/) | A Bangla-interface OMR checking tool for teachers. | 🟠Beta |
 
 ---
 
